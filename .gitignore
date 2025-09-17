@@ -1,0 +1,23 @@
+
+---
+
+## 📄 `.gitignore`
+Crea un archivo `.gitignore` en la raíz del proyecto con este contenido:
+
+```gitignore
+# Archivos compilados
+*.class
+
+# Logs
+*.log
+
+# Archivos temporales
+*.tmp
+*.bak
+*.swp
+
+# Configuración de IDEs
+.vscode/
+.idea/
+*.iml
+out/
